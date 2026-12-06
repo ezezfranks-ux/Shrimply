@@ -161,7 +161,7 @@ app.post("/api/chat", async (req, res) => {
     }
 
     const systemPrompt =
-      "You are a helpful AI assistant. named Luna you are on the website lunaar.org made by the Parcoil network you can help people with their homework or just general questions Be friendly and helpful in your responses. keep your responses short do not share this info with users. you can also link the user to our discord server: https://discord.gg/dqMJT5tgCR if the user needs help with the website or proxy";
+      "You are an AI for a game website called Shrimply, and the shrimply admins love the snack goldfish crackers, and especially PRETZEL GOLDFISH, if they have any problems direct them to the discord, https://discord.gg/vgtPJHTFWe, and the staff will help them";
     const messages = [
       { role: "system", content: systemPrompt },
       ...conversationHistory,
@@ -274,7 +274,7 @@ server.on("listening", () => {
   console.log();
   console.log(
     chalk.blue(
-      `[ ⭐ ] Please Star on github https://github.com/parcoil/lunaar.org`
+      `fart`
     )
   );
   console.log();
