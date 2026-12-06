@@ -1,5 +1,5 @@
 console.log(
-  `%\u004C\u0075\u006E\u0061\u0061\u0072%c v7 - home.js Loaded`,
+  `${%55;%52;%51;%44;%41;%52}%c v7 - home.js Loaded`,
   "font-size: 16px; background-color: #9282fb; border-top-left-radius: 5px; border-bottom-left-radius: 5px; padding: 4px; font-weight: bold;",
   "font-size: 16px; background-color: #090810; font-weight: bold; padding: 4px; border-top-right-radius: 5px; border-bottom-right-radius: 5px;"
 );
@@ -19,24 +19,12 @@ function openApp(url) {
 
 const rngText = document.getElementById("rng-text");
 const greetings = [
-  "Soixante Sept",
-  "Bayerische Motoren Werke ist schlecht",
-  "Hello!",
-  "v7 is here!",
-  "Freedom",
-  "The Best",
-  "Welcome to the best",
-  "Welcome",
-  "こんにちは",
-  "こんにちは",
-  "こんにちは",
-  "\u004C\u0075\u006E\u0061\u0061\u0072",
-  "uhh",
-  "Audi Is better",
-  "Try The Audi theme!",
-  "3.0l tfsi > B58",
-  "VWAG",
-  "Amplify is a LLM"
+  "Shrimply Delicious!",
+  "also try Griffin Games!",
+  "WE ARE PRETZEL IN A GOLDFISH WORLD",
+  "da ding ding ding!",
+  "gene belcher games soon",
+  "because YOUTUBE is where the poop is!"
 ];
 function getRandomGreeting() {
   const randomIndex = Math.floor(Math.random() * greetings.length);
@@ -213,7 +201,7 @@ function createShortcutElement(name, url, icon) {
 
   const menuBtn = document.createElement("button");
   menuBtn.className = "shortcut-menu-btn";
-  menuBtn.innerHTML = "<i class='fa-solid fa-ellipsis-vertical'></i>";
+  menuBtn.innerHTML = "<i class='fas fa-ellipsis-vertical'></i>";
   menuBtn.addEventListener("click", (e) => {
     e.stopPropagation();
     dropdown.classList.toggle("show");
@@ -223,7 +211,7 @@ function createShortcutElement(name, url, icon) {
   dropdown.className = "shortcut-dropdown";
 
   const editBtn = document.createElement("button");
-  editBtn.innerHTML = "<i class='fa-solid fa-pencil'></i> Edit";
+  editBtn.innerHTML = "<i class='fas fa-pencil'></i> Edit";
   editBtn.addEventListener("click", async (e) => {
     e.stopPropagation();
     try {
@@ -279,7 +267,7 @@ function createShortcutElement(name, url, icon) {
   });
 
   const deleteBtn = document.createElement("button");
-  deleteBtn.innerHTML = "<i class='fa-solid fa-trash'></i> Delete";
+  deleteBtn.innerHTML = "<i class='fas fa-trash'></i> Delete";
   deleteBtn.addEventListener("click", async (e) => {
     e.stopPropagation();
     const res = await Swal.fire({
