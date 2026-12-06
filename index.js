@@ -149,7 +149,7 @@ app.get("/api/ai-status", async (req, res) => {
 
 // this is for the users who have a bookmark like https://lunaar.org/play?game=2048
 app.get("/play", (req, res) => {
-  res.redirect("/science");
+  res.redirect("/science.html");
 });
 
 app.post("/api/chat", async (req, res) => {
@@ -207,7 +207,7 @@ app.post("/api/chat", async (req, res) => {
     });
   }
 });
-app.get("/science", (req, res) => {
+app.get("/science.html", (req, res) => {
   res.sendFile(join(__dirname, publicPath, "html", "games.html"));
 });
 app.get("/forum/*", (req, res) => {
